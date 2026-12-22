@@ -1,0 +1,17 @@
+{
+  "name": "Disassemble Lab",
+  "short_name": "Disassemble",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0b0d",
+  "theme_color": "#0a0b0d",
+  "description": "Exploded 3D teardowns of laptops, mobiles, headphones and earphones, 2000 to today.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

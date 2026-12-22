@@ -1,0 +1,9 @@
+{
+  "appId": "com.shauryasrivastava.disassemblelab",
+  "appName": "Disassemble Lab",
+  "webDir": "www",
+  "backgroundColor": "#0a0b0d",
+  "android": {
+    "allowMixedContent": false
+  }
+}
