@@ -11,8 +11,8 @@ An interactive 3D teardown bench by [Shaurya Srivastava](https://github.com/ersh
 | What you want | Link |
 |---|---|
 | **Try it live in your browser** (no download) | **https://ershaurya0227.github.io/disassemble-lab/** |
-| **Download full project ZIP** (web + PWA + Android) | **https://github.com/ershaurya0227/disassemble-lab/releases/latest/download/disassemble-lab.zip** |
-| **Download web-only ZIP** (unzip, open `index.html`) | **https://github.com/ershaurya0227/disassemble-lab/releases/latest/download/disassemble-lab-web.zip** |
+| **Download full project ZIP** (web + PWA + Android) | **https://github.com/ershaurya0227/disassemble-lab/archive/refs/heads/main.zip** |
+| **Download web-only ZIP** (unzip, open `index.html`) | https://github.com/ershaurya0227/disassemble-lab/releases/latest/download/disassemble-lab-web.zip |
 | All releases | https://github.com/ershaurya0227/disassemble-lab/releases |
 | Source code ZIP (latest `main`) | https://github.com/ershaurya0227/disassemble-lab/archive/refs/heads/main.zip |
 
